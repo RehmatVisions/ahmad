@@ -27,8 +27,8 @@
     .hero{position:relative;display:grid;min-height:660px;grid-template-columns:1.13fr .87fr;align-items:center;gap:45px;padding-block:80px 95px;perspective:1000px}
     .hero::after{position:absolute;z-index:-1;top:80px;right:5%;width:410px;height:410px;border:1px solid #e8ebf3;border-radius:50%;content:"";box-shadow:0 0 0 35px rgb(36 91 250 / 2%),0 0 0 75px rgb(36 91 250 / 1%)}
     .hero-copy{position:relative;z-index:1}.hero .eyebrow{display:inline-flex;align-items:center;margin-bottom:20px;padding:9px 12px;border:1px solid #e4e8f1;background:rgb(255 255 255 / 68%);font-size:11px;animation:fade-up .8s .1s both}
-    h1{margin:0;font-size:clamp(72px,10.8vw,144px);font-weight:800;line-height:.78;letter-spacing:-.105em}
-    h1 span{display:block;color:var(--blue)}    .role{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:25px 0 0}
+    h1{margin:0;font-size:clamp(72px,10.8vw,144px);font-weight:800;line-height:.86;letter-spacing:-.105em}
+    h1>span{display:block;color:var(--blue)}    .role{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:25px 0 0}
     .role-title{padding-right:12px;border-right:1px solid #d5d9e3;color:var(--blue);font:500 12px var(--mono);letter-spacing:.08em}
     .role-focus{color:#606671;font-size:15px;font-weight:600;letter-spacing:-.02em}
     .intro{max-width:430px;margin:17px 0 26px;color:#626875;font-size:17px;line-height:1.75}
@@ -50,9 +50,25 @@
     section{padding-block:76px;border-top:1px solid var(--line)}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin-bottom:34px}
     h2{margin:9px 0 0;font-size:clamp(38px,6vw,68px);font-weight:700;line-height:1;letter-spacing:-.075em}
     .section-note{max-width:290px;margin:0 0 5px;color:var(--muted);font-size:15px}
-    .about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px}.about-title{max-width:420px}
-    .about-copy{max-width:610px;padding-top:25px}.about-copy p{margin:0 0 12px;color:#676d78}.about-copy .about-lead{color:var(--ink);font-size:19px;line-height:1.55;letter-spacing:-.035em}
-    .about-grid{align-items:start}.about-grid .reveal:first-child{position:sticky;top:105px}.about-copy{position:relative;border-left:1px solid var(--line);padding:8px 0 8px 28px}.about-copy::before{position:absolute;top:8px;left:-4px;width:7px;height:7px;border-radius:50%;background:var(--blue);content:""}.about-copy p{transition:transform .3s ease,color .3s ease}.about-copy p:hover{transform:translateX(5px);color:#424955}
+    .about-section{position:relative;overflow:hidden;padding-block:100px;background:linear-gradient(132deg,#fff 0%,#f2f5fc 62%,#f7f8fa 100%);isolation:isolate}
+    .about-section::before{position:absolute;z-index:-1;top:8%;right:-190px;width:550px;height:550px;border:1px solid rgb(36 91 250 / 10%);border-radius:50%;content:"";box-shadow:0 0 0 38px rgb(36 91 250 / 2%),0 0 0 84px rgb(36 91 250 / 1.5%)}
+    .about-layout{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:clamp(45px,8vw,112px)}
+    .about-display{position:relative;min-width:0;padding:24px 0 18px}
+    .about-display::before{position:absolute;z-index:-1;top:-25px;left:8%;width:210px;height:210px;border:1px solid rgb(36 91 250 / 15%);border-radius:50%;content:"";box-shadow:0 0 0 22px rgb(36 91 250 / 3%),0 0 0 44px rgb(36 91 250 / 2%)}
+    .about-display .eyebrow{margin-bottom:28px}
+    .about-title{position:relative;margin:0;font-size:clamp(58px,8.2vw,104px);font-weight:800;line-height:.82;letter-spacing:-.105em}
+    .about-title span{display:inline-block}
+    .about-role{display:flex;align-items:center;gap:12px;margin:29px 0 0;color:#606671;font:500 12px var(--mono);letter-spacing:.1em}
+    .about-role::before{width:34px;height:1px;background:var(--blue);content:""}
+    .about-copy{position:relative;padding-top:2px}
+    .about-point{display:grid;grid-template-columns:39px minmax(0,1fr);gap:13px;padding:20px 0;border-top:1px solid rgb(21 23 28 / 12%)}
+    .about-point:last-child{border-bottom:1px solid rgb(21 23 28 / 12%)}
+    .about-point-index{padding-top:5px;color:var(--blue);font:11px var(--mono);letter-spacing:.04em}
+    .about-point p{margin:0;color:#676d78;font-size:15px;line-height:1.75}
+    .about-point .about-lead{color:var(--ink);font-size:clamp(19px,2.1vw,25px);line-height:1.48;letter-spacing:-.04em}
+    .gsap-enhanced .reveal{transition:none}
+    .motion-word-clip{display:inline-block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.2em;vertical-align:top}
+    .motion-word{display:inline-block;transform-origin:50% 100%}
     .skill-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
     .skill-card{min-height:248px;padding:17px;border:1px solid var(--line);background:linear-gradient(155deg,#fff,#f8f9fc);transition:transform .35s,border-color .35s,box-shadow .35s}
     .skill-card:hover{transform:translateY(-5px);border-color:#c8d5ff;box-shadow:0 16px 36px rgb(35 67 145 / 8%)}
@@ -64,6 +80,19 @@
     .project-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
     .service-card{min-height:112px;display:flex;align-items:flex-end;position:relative;overflow:hidden}.service-card::before{position:absolute;top:-24px;right:-24px;width:82px;height:82px;border:1px solid rgb(36 91 250 / 10%);border-radius:50%;content:"";transition:transform .45s ease,background .45s ease}.service-card::after{position:absolute;top:16px;right:16px;width:7px;height:7px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px rgb(36 91 250 / 7%);content:"";transition:transform .45s ease}.service-card:hover::before{transform:scale(1.18);background:rgb(36 91 250 / 3%)}.service-card:hover::after{transform:scale(1.25)}
     .whatsapp-button{position:fixed;z-index:30;right:22px;bottom:22px;display:grid;width:58px;height:58px;place-items:center;border:1px solid rgb(255 255 255 / 28%);border-radius:50%;background:#25d366;color:#fff;box-shadow:0 12px 30px rgb(20 100 55 / 24%);transition:transform .25s ease,box-shadow .25s ease,background .25s ease;animation:whatsapp-enter .65s .6s both}.whatsapp-button:hover{transform:translateY(-5px) scale(1.04);background:#20bd5a;box-shadow:0 16px 38px rgb(20 100 55 / 32%)}.whatsapp-button svg{width:29px;height:29px;fill:currentColor}.whatsapp-button::before{position:absolute;inset:-6px;border:1px solid rgb(37 211 102 / 34%);border-radius:50%;content:"";animation:whatsapp-pulse 2.4s ease-out infinite}
+    .availability-status{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 10px;border:1px solid #dfe5f2;border-radius:3px;background:rgb(255 255 255 / 72%);color:#596172;font:11px var(--mono);text-transform:uppercase}.availability-status::before{width:7px;height:7px;border-radius:50%;background:#27b36a;box-shadow:0 0 0 4px rgb(39 179 106 / 10%);content:""}
+    .hero-socials{display:flex;flex-wrap:wrap;gap:15px;margin-top:15px}.hero-socials a{color:#656c78;font:11px var(--mono);text-transform:uppercase}.hero-socials a:hover{color:var(--blue)}
+    .qa-chip{position:absolute;z-index:3;display:inline-flex;align-items:center;min-height:28px;padding:6px 9px;border:1px solid rgb(36 91 250 / 16%);border-radius:3px;background:rgb(255 255 255 / 92%);color:#596172;font:10px var(--mono);text-transform:uppercase;box-shadow:0 8px 22px rgb(39 65 120 / 8%)}.qa-chip-one{top:94px;left:12px}.qa-chip-two{right:-5px;bottom:115px}.qa-chip-three{bottom:52px;left:5px}
+    .theme-toggle{display:grid;width:44px;height:44px;flex:0 0 44px;place-items:center;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--ink);cursor:pointer}.theme-toggle:hover{border-color:var(--blue);color:var(--blue)}
+    body.dark{--ink:#edf0f7;--muted:#9aa4b5;--line:#303642;--paper:#151922;--white:#1d2230}
+    body.dark .topbar{border-bottom-color:rgb(255 255 255 / 8%);background:rgb(21 25 34 / 88%)}
+    body.dark .hero::after,body.dark .about-section::before{border-color:rgb(126 153 255 / 12%)}
+    body.dark .hero .eyebrow,body.dark .availability-status,body.dark .qa-chip{border-color:#343d50;background:rgb(29 34 48 / 92%)}
+    body.dark .role-focus,body.dark .intro,body.dark .about-point p,body.dark .project-info p{color:#abb4c3}
+    body.dark .skill-card,body.dark .project-card,body.dark .mock-window,body.dark .auth-window,body.dark .student-ui,body.dark .certificate-link{border-color:#303746;background:#1d2230}
+    body.dark .about-section{background:linear-gradient(132deg,#1a1f2b 0%,#171c27 62%,#151922 100%)}
+    body.dark .ticker,body.dark .education,body.dark .experience-card{background:#1a1f29}
+    body.dark .nav-cta{border-color:#edf0f7}.body-dark
     .project-card{min-width:0;overflow:hidden;border:1px solid var(--line);background:#fff;transition:transform .3s,border-color .3s,box-shadow .3s}
     .project-card:hover{transform:translateY(-5px);border-color:#c8d5ff;box-shadow:0 16px 40px rgb(35 67 145 / 10%)}
     .project-art{position:relative;display:grid;min-height:178px;overflow:hidden;place-items:center;padding:16px;isolation:isolate}
@@ -136,7 +165,9 @@
     .contact-links{display:flex;flex-wrap:wrap;gap:10px}.contact .button{border-color:#717986}.contact .button:hover{border-color:var(--blue)}
     .footer{display:flex;justify-content:space-between;gap:20px;padding-block:22px;color:var(--muted)}
     .footnote{margin:0;font-size:12px}.socials{display:flex;gap:18px;font:12px var(--mono);text-transform:uppercase}
-    .reveal{opacity:0;transform:translateY(24px) scale(.985);clip-path:inset(0 0 12%);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1),clip-path .8s cubic-bezier(.2,.7,.2,1)}.reveal.on{opacity:1;transform:none;clip-path:inset(0)}
+    .reveal{opacity:1;transform:none;clip-path:none}
+    .reveal-ready .reveal{opacity:0;transform:translateY(24px) scale(.985);clip-path:inset(0 0 12%);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1),clip-path .8s cubic-bezier(.2,.7,.2,1)}
+    .reveal-ready .reveal.on{opacity:1;transform:none;clip-path:inset(0)}
     h1.reveal.on{animation:title-arrive .95s cubic-bezier(.2,.7,.2,1) both}
     .delay{transition-delay:.13s}.delay2{transition-delay:.24s}
     .ticker{overflow:hidden;padding:15px 0;border-block:1px solid var(--line);background:#fff}
@@ -151,19 +182,19 @@
     @keyframes portrait-enter{from{opacity:0;clip-path:inset(12% 0 12%);transform:scale(.94) rotateY(-7deg)}to{opacity:1;clip-path:inset(0);transform:scale(1) rotateY(0)}}
     @keyframes fade-up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
     @keyframes ticker{to{transform:translateX(-50%)}}
-    @media(prefers-reduced-motion:reduce){    *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.ticker-track{animation:none}}
+    @media(prefers-reduced-motion:reduce){    *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none;clip-path:none}.ticker-track{animation:none}}
     @media(max-width:760px){
       .wrap{width:calc(100% - 38px)}nav{min-height:62px}.nav-links{position:absolute;top:61px;right:0;left:0;display:none;flex-direction:column;gap:0;padding:12px 20px 18px;border-bottom:1px solid var(--line);background:var(--paper)}
       .nav-links.open{display:flex}.nav-links a{padding:11px 0}.nav-cta{margin-left:auto;margin-right:12px;font-size:12px;padding:9px 12px}.menu{display:block}
       .hero{min-height:auto;grid-template-columns:1fr;gap:12px;padding-block:56px 90px}.hero::after{top:390px;right:2%;width:280px;height:280px}
-      .about-grid .reveal:first-child{position:static}.about-copy{padding-left:20px}.whatsapp-button{right:14px;bottom:14px;width:52px;height:52px}.whatsapp-button svg{width:26px;height:26px}
+      .about-copy{padding-left:20px}.whatsapp-button{right:14px;bottom:14px;width:52px;height:52px}.whatsapp-button svg{width:26px;height:26px}
       .hero-visual{overflow:hidden}
-      h1{font-size:clamp(74px,18vw,130px)}.hero-visual{min-height:390px}.portrait{height:320px}.scroll{bottom:25px}
-      section{padding-block:58px}.section-head{align-items:flex-start;flex-direction:column;margin-bottom:25px}.about-grid{grid-template-columns:1fr;gap:10px}.about-copy{padding-top:10px}
+      h1{font-size:clamp(38px,15vw,112px)}.hero-visual{min-height:390px}.portrait{height:320px}.scroll{bottom:25px}
+      section{padding-block:58px}.section-head{align-items:flex-start;flex-direction:column;margin-bottom:25px}.about-section{padding-block:72px}.about-layout{grid-template-columns:1fr;gap:34px}.about-display{padding:10px 0 4px}.about-display .eyebrow{margin-bottom:24px}.about-title{font-size:clamp(64px,14vw,100px)}.about-point{padding:16px 0}
       .skill-grid,.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-art{min-height:170px;padding:12px}.journey-grid{grid-template-columns:1fr;gap:28px}.contact-row{align-items:flex-start;flex-direction:column}.footer{align-items:flex-start;flex-direction:column}
     }
     .eyebrow-short{display:none}
-    @media(max-width:420px){.brand{font-size:11px}.nav-cta{font-size:11px;padding:9px 10px}.education{align-items:flex-start;flex-direction:column}.education .meta{text-align:left}.hero-copy,.hero-visual{min-width:0}.hero-visual{min-height:355px;overflow:hidden}.hero h1{overflow-wrap:anywhere}.hero .eyebrow{font-size:11px}.role{align-items:flex-start;flex-direction:column;gap:4px;margin-top:20px}.role-title{padding:0;border:0}.eyebrow-wide{display:none}.eyebrow-short{display:inline}.orbit{width:280px;height:280px}.portrait{height:290px}.skill-grid{gap:9px}.skill-card{min-height:0;padding:13px}.skill-illustration{height:92px}.skill-illustration svg{width:95px;height:78px}.skill-card h3{font-size:16px}.skill-card p{font-size:13px}.project-grid{grid-template-columns:1fr}.project-art{min-height:195px}.certificate-grid{gap:8px}.certificate-placeholder{min-height:142px;padding:9px}}
+    @media(max-width:420px){.brand{font-size:11px}.nav-cta{font-size:11px;padding:9px 10px}.education{align-items:flex-start;flex-direction:column}.education .meta{text-align:left}.hero-copy,.hero-visual{min-width:0}.hero-visual{min-height:355px;overflow:hidden}.hero h1{white-space:nowrap}.hero .eyebrow{font-size:11px}.role{align-items:flex-start;flex-direction:column;gap:4px;margin-top:20px}.role-title{padding:0;border:0}.eyebrow-wide{display:none}.eyebrow-short{display:inline}.orbit{width:280px;height:280px}.portrait{height:290px}.skill-grid{gap:9px}.skill-card{min-height:0;padding:13px}.skill-illustration{height:92px}.skill-illustration svg{width:95px;height:78px}.skill-card h3{font-size:16px}.skill-card p{font-size:13px}.project-grid{grid-template-columns:1fr}.project-art{min-height:195px}.certificate-grid{gap:8px}.certificate-placeholder{min-height:142px;padding:9px}}
   </style>
 </head>
 <body>
@@ -175,6 +206,7 @@
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
       </div>
       <a class="nav-cta" href="#contact">LET’S CONNECT ↗</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">◐</button>
       <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">☰</button>
     </nav>
   </header>
@@ -185,15 +217,20 @@
         <p class="eyebrow"><span class="blue">●</span> &nbsp;<span class="eyebrow-wide">QUALITY ASSURANCE / PORTFOLIO 2026</span><span class="eyebrow-short">QA PORTFOLIO / 2026</span></p>
         <h1 class="reveal">MUHAMMAD<span>AHMAD.</span></h1>
         <div class="role"><span class="role-title">QA ENGINEER</span><span class="role-focus">MANUAL &amp; FUNCTIONAL TESTING</span></div>
-        <p class="intro"><strong>Quality Is Not an Accident. It’s Carefully Tested.</strong><br>I help ensure digital products deliver reliable, seamless, and user-friendly experiences through structured manual and functional testing.</p>
+        <p class="intro"><strong>Hi, I'm Muhammad Ahmad </strong><br>— a passionate QA Engineer dedicated to delivering reliable, high-quality software experiences. I specialize in Manual Testing, Functional Testing, API Testing, and Software Quality Assurance. I focus on identifying bugs, uncovering potential issues, and ensuring applications perform smoothly and consistently.</p>
         <div class="actions">
-          <a class="button button-dark" href="#projects">EXPLORE MY PROJECTS <span>↘</span></a>
-          <a class="button button-light" href="Muhammad_Ahmad_QA_CV.pdf" download="Muhammad_Ahmad_QA_CV.pdf">DOWNLOAD MY CV <span>↓</span></a>
+          <a class="button button-dark" href="#projects">Explore My Projects <span>↘</span></a>
+          <a class="button button-light" href="Muhammad_Ahmad_QA_CV.pdf" download="Muhammad_Ahmad_QA_CV.pdf">Download CV <span>↓</span></a>
         </div>
+        <div class="availability-status">Available for opportunities</div>
+        <div class="hero-socials"><a href="https://github.com/RehmatVisions/ahmad" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ahmad-tariq-852585345/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
         <div class="hero-meta mono"><span>BASED IN <b>LAHORE, PAKISTAN</b></span><span>FOCUS <b>MANUAL &amp; FUNCTIONAL QA</b></span></div>
       </div>
       <div class="hero-visual reveal delay" aria-label="Portrait of Muhammad Ahmad and animated QA status panels">
         <div class="orbit" aria-hidden="true"></div>
+        <span class="qa-chip qa-chip-one">Manual Testing</span>
+        <span class="qa-chip qa-chip-two">Bug Reporting</span>
+        <span class="qa-chip qa-chip-three">Regression QA</span>
         <div class="portrait"><img class="portrait-photo" src="profile.jpg" alt="Portrait of Muhammad Ahmad, QA Engineer" width="1086" height="1448" fetchpriority="high"><div class="portrait-caption"><span>Muhammad Ahmad</span><span>QA Engineer</span></div></div>
       </div>
       <p class="scroll eyebrow">SCROLL TO EXPLORE &nbsp; ↓</p>
@@ -206,14 +243,18 @@
       </div>
     </div>
 
-    <section id="about">
-      <div class="wrap about-grid">
-        <div class="reveal"><p class="eyebrow">01 / ABOUT</p><h2 class="about-title">Hi, I’m <span class="blue">Muhammad Ahmad.</span></h2></div>
-        <div class="about-copy reveal delay">
-          <p class="about-lead">Motivated and detail-oriented aspiring QA Engineer with knowledge of manual testing, software testing fundamentals, SDLC and STLC.</p>
-          <p>Familiar with designing test cases, performing functional, UI, smoke, regression and negative testing, and reporting defects across web and mobile application examples.</p>
-          <p>Basic knowledge of HTML, CSS, JavaScript and C++, supporting an understanding of web applications and technical requirements.</p>
-          <p>Eager to contribute to software quality while continuing to develop practical QA skills.</p>
+    <section id="about" class="about-section">
+      <div class="wrap about-layout">
+        <div class="about-display reveal">
+          <p class="eyebrow">01 / ABOUT</p>
+          <h2 class="about-title">MUHAMMAD<br><span class="blue">AHMAD.</span></h2>
+          <p class="about-role">QA ENGINEER</p>
+        </div>
+        <div class="about-copy">
+          <div class="about-point reveal"><span class="about-point-index">01</span><p class="about-lead">Muhammad Ahmad is a detail-oriented QA Engineer committed to delivering reliable, high-quality software through thoughtful testing and clear analysis.</p></div>
+          <div class="about-point reveal"><span class="about-point-index">02</span><p>Experienced in designing test cases and performing manual, functional, UI, smoke, regression, and negative testing across web and mobile applications.</p></div>
+          <div class="about-point reveal"><span class="about-point-index">03</span><p>Knowledge of HTML, CSS, JavaScript, C++, SDLC, STLC, and API testing supports a practical understanding of application behavior and technical requirements.</p></div>
+          <div class="about-point reveal"><span class="about-point-index">04</span><p>Focused on identifying issues early, communicating defects clearly, and continuously improving software quality.</p></div>
         </div>
       </div>
     </section>
@@ -329,8 +370,8 @@
       <div class="wrap reveal">
         <p class="eyebrow">08 / CONTACT</p><h2>Let’s make quality<br>feel effortless<span class="blue">.</span></h2>
         <div class="contact-row">
-          <div><p>Muhammad Ahmad</p><p>Askari Hostel, Street ANN7, Formanites Housing Scheme, Lahore</p><a class="button button-dark" href="mailto:ahmadtariq5499@gmail.com">EMAIL ME &nbsp; ↗</a></div>
-          <div class="contact-links"><a class="button" href="mailto:ahmadtariq5499@gmail.com">ahmadtariq5499@gmail.com</a><a class="button" href="https://www.linkedin.com/in/ahmad-tariq-852585345/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a></div>
+          <div><p>Muhammad Ahmad</p><p>Lahore, Pakistan</p><a class="button button-dark" href="mailto:ahmadtariq5499@gmail.com">EMAIL ME &nbsp; ↗</a></div>
+          <div class="contact-links"><a class="button" href="mailto:ahmadtariq5499@gmail.com">ahmadtariq5499@gmail.com</a><a class="button" href="https://github.com/RehmatVisions/ahmad" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a class="button" href="https://www.linkedin.com/in/ahmad-tariq-852585345/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a></div>
         </div>
       </div>
     </section>
@@ -339,8 +380,23 @@
   <a class="whatsapp-button" href="https://wa.me/923166424232" target="_blank" rel="noopener noreferrer" aria-label="Chat with Muhammad Ahmad on WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.05 3A12.92 12.92 0 0 0 5.1 22.6L3.5 28.5l6.1-1.6A13 13 0 1 0 16.05 3Zm7.55 18.35c-.32.9-1.86 1.72-2.56 1.83-.66.1-1.5.14-2.42-.15-.56-.17-1.28-.42-2.2-.82-3.87-1.67-6.39-5.55-6.58-5.8-.19-.26-1.57-2.09-1.57-3.98 0-1.89 1-2.82 1.35-3.21.35-.38.77-.48 1.03-.48h.74c.24.01.56-.09.87.66.32.78 1.09 2.67 1.19 2.86.1.2.16.42.03.68-.13.26-.19.42-.38.65-.19.23-.4.52-.57.69-.19.19-.39.39-.17.77.22.38.98 1.61 2.1 2.61 1.44 1.28 2.65 1.68 3.03 1.87.38.19.61.16.83-.1.22-.26.96-1.12 1.22-1.51.26-.38.51-.32.87-.19.35.13 2.24 1.06 2.62 1.25.38.19.64.29.74.45.1.16.1.93-.22 1.83Z"/></svg>
   </a>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script>
+    document.documentElement.classList.add("reveal-ready");
     const menuButton=document.querySelector(".menu"),navLinks=document.querySelector(".nav-links");
+    const themeButton=document.querySelector(".theme-toggle");
+    const savedTheme=localStorage.getItem("portfolio-theme");
+    const setTheme=theme=>{
+      const dark=theme==="dark";
+      document.body.classList.toggle("dark",dark);
+      themeButton.textContent=dark?"☀":"◐";
+      themeButton.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");
+      themeButton.setAttribute("title",dark?"Switch to light mode":"Switch to dark mode");
+      localStorage.setItem("portfolio-theme",theme);
+    };
+    setTheme(savedTheme==="dark"?"dark":"light");
+    themeButton.addEventListener("click",()=>setTheme(document.body.classList.contains("dark")?"light":"dark"));
     menuButton.addEventListener("click",()=>{const open=menuButton.getAttribute("aria-expanded")==="true";menuButton.setAttribute("aria-expanded",String(!open));menuButton.setAttribute("aria-label",open?"Open navigation menu":"Close navigation menu");navLinks.classList.toggle("open",!open)});
     navLinks.addEventListener("click",event=>{if(event.target.closest("a")){navLinks.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","Open navigation menu")}});
     document.querySelector("#year").textContent=new Date().getFullYear();
@@ -355,10 +411,65 @@
       heroVisual.addEventListener("pointerleave",()=>{heroVisual.style.transform=""});
     }
     const targets=document.querySelectorAll(".reveal");
-    if("IntersectionObserver"in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if(window.gsap&&window.ScrollTrigger&&!reduceMotion){
+      gsap.registerPlugin(ScrollTrigger);
+      document.documentElement.classList.add("gsap-enhanced");
+      const splitWords=heading=>{
+        const label=heading.innerText.replace(/\s+/g," ").trim();
+        const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);
+        const textNodes=[];
+        while(walker.nextNode())if(walker.currentNode.nodeValue.trim())textNodes.push(walker.currentNode);
+        textNodes.forEach(node=>{
+          const fragment=document.createDocumentFragment();
+          node.nodeValue.split(/(\s+)/).forEach(part=>{
+            if(!part)return;
+            if(/^\s+$/.test(part)){fragment.appendChild(document.createTextNode(part));return}
+            const clip=document.createElement("span"),word=document.createElement("span");
+            clip.className="motion-word-clip";word.className="motion-word";word.textContent=part;clip.appendChild(word);fragment.appendChild(clip);
+          });
+          node.parentNode.replaceChild(fragment,node);
+        });
+        heading.setAttribute("aria-label",label);
+        return heading.querySelectorAll(".motion-word");
+      };
+      gsap.utils.toArray(".hero h1, .section-head h2, .contact h2").forEach(heading=>{
+        const words=splitWords(heading);
+        gsap.fromTo(words,{yPercent:115,rotate:2,autoAlpha:0},{yPercent:0,rotate:0,autoAlpha:1,duration:.95,ease:"power4.out",stagger:.055,scrollTrigger:{trigger:heading,start:"top 86%",once:true}});
+      });
+      gsap.fromTo(".hero .role,.hero .intro,.hero .actions,.hero .hero-meta",{autoAlpha:0,y:18},{autoAlpha:1,y:0,duration:.8,ease:"power3.out",stagger:.12,delay:.35});
+      gsap.utils.toArray(".reveal").forEach(element=>{
+        if(element.matches(".project-card,.skill-card")||element.closest(".about-copy")||element.matches(".section-head,.contact .wrap"))return;
+        if(element.closest(".hero")){
+          gsap.fromTo(element,{autoAlpha:0,y:28,scale:.98,clipPath:"inset(0 0 14%)"},{autoAlpha:1,y:0,scale:1,clipPath:"inset(0 0 0%)",duration:1.05,ease:"power3.out",delay:element.matches("h1")?.18:.38,scrollTrigger:{trigger:element,start:"top 95%",once:true}});
+          return;
+        }
+        gsap.fromTo(element,{autoAlpha:0,y:32,scale:.985,clipPath:"inset(0 0 12%)"},{autoAlpha:1,y:0,scale:1,clipPath:"inset(0)",duration:.9,ease:"power3.out",scrollTrigger:{trigger:element,start:"top 88%",once:true}});
+      });
+      gsap.utils.toArray(".skill-grid,.project-grid,.journey-grid").forEach(grid=>{
+        const items=Array.from(grid.children).filter(item=>item.classList.contains("reveal"));
+        if(!items.length)return;
+        gsap.fromTo(items,{autoAlpha:0,y:44,scale:.96,clipPath:"inset(8% 0 0)"},{autoAlpha:1,y:0,scale:1,clipPath:"inset(0)",duration:1,ease:"power3.out",stagger:.12,scrollTrigger:{trigger:grid,start:"top 84%",once:true}});
+      });
+      gsap.utils.toArray(".project-art").forEach(art=>{
+        gsap.fromTo(art,{clipPath:"inset(12% 8% 12%)",scale:.96},{clipPath:"inset(0)",scale:1,duration:1.1,ease:"power3.inOut",scrollTrigger:{trigger:art,start:"top 88%",once:true}});
+      });
+      gsap.utils.toArray(".about-point").forEach((point,index)=>{
+        gsap.fromTo(point,{x:26,y:0,scale:1,autoAlpha:0,clipPath:"inset(0 0 0 8%)"},{x:0,y:0,scale:1,autoAlpha:1,clipPath:"inset(0)",duration:.8,ease:"power3.out",delay:index*.06,scrollTrigger:{trigger:point,start:"top 88%",once:true}});
+      });
+      gsap.to(".about-title",{y:-14,ease:"none",scrollTrigger:{trigger:".about-section",start:"top bottom",end:"bottom top",scrub:.6}});
+      gsap.to(".hero-copy",{y:-18,ease:"none",scrollTrigger:{trigger:".hero",start:"top top",end:"bottom top",scrub:.7}});
+      gsap.utils.toArray(".about-point").forEach(point=>{
+        const index=point.querySelector(".about-point-index");
+        gsap.fromTo(index,{scale:.7,autoAlpha:.35},{scale:1,autoAlpha:1,duration:.6,ease:"back.out(1.7)",scrollTrigger:{trigger:point,start:"top 86%",once:true}});
+      });
+      ScrollTrigger.refresh();
+      window.addEventListener("pagehide",()=>ScrollTrigger.getAll().forEach(trigger=>trigger.kill()),{once:true});
+    }else if("IntersectionObserver"in window&&!reduceMotion){
       const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("on");observer.unobserve(entry.target)}}),{threshold:.12});
       targets.forEach(target=>observer.observe(target));
     }else targets.forEach(target=>target.classList.add("on"));
+    window.setTimeout(()=>targets.forEach(target=>target.classList.add("on")),1200);
   </script>
 </body>
 </html>
